@@ -51,6 +51,7 @@ use Illuminate\Http\Request;
 // });
     // Front pages 
 
+    // test controller => admin  panel  ko  table  ke  through  update  kiya  gya hai 
     Route::get('/test', function(){
 
     //  $user = User::find(1);
@@ -64,6 +65,8 @@ use Illuminate\Http\Request;
     return "updated";
 
     });
+
+     // end test controller
     Route::get('/', [FrontController::class, 'index'])->name('front.home');
     Route::get('/shop/{categorySlug?}/{subCategorySlug?}', [ShopController::class, 'index'])->name('front.shop');
     Route::get('/product/{slug}', [ShopController::class, 'product'])->name('front.product');
