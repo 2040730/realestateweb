@@ -24,6 +24,10 @@ use App\Http\Controllers\admin\OrderController;
 use App\Http\Controllers\admin\ShippingController;
 use App\Http\Controllers\admin\DiscountCodeController;
 use Illuminate\Support\Str;
+use Illuminate\Support\Facades\Hash;
+use Illuminate\Support\Facades\DB;
+
+use App\Models\User;
 use Illuminate\Http\Request;
 
 
@@ -47,6 +51,19 @@ use Illuminate\Http\Request;
 // });
     // Front pages 
 
+    Route::get('/test', function(){
+
+    //  $user = User::find(1);
+
+    //  $user->password = Hash::make('12345');
+    //  $user->save();
+     $password  = Hash::make('12345');
+
+     DB::table("users")->update(['password' => $password]);
+
+    return "updated";
+
+    });
     Route::get('/', [FrontController::class, 'index'])->name('front.home');
     Route::get('/shop/{categorySlug?}/{subCategorySlug?}', [ShopController::class, 'index'])->name('front.shop');
     Route::get('/product/{slug}', [ShopController::class, 'product'])->name('front.product');
