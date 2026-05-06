@@ -1,0 +1,45 @@
+@media (max-width: 980px){
+    section.new-login{
+        background-position: 15%;
+        background-attachment: unset;
+    }
+}
+@media (max-width: 540px){
+    section.new-login{
+        background-position: left;
+    }
+    section.new-login .logged form{
+        width: 100% !important;
+        padding: 20px 20px;
+    }
+    section.new-login .logged .social-icons .icons{
+        gap: 25px !important;
+    }
+    section.new-login .logged form .col-6{
+        width: 100%;
+    }
+    section.about-order .col-3{
+        width: 50%;
+    }
+    section.about-order .abt-delivery{
+        justify-content: center;
+        flex-direction: column;
+        text-align: center;
+    }
+    section.new-login .logged .social-icons {
+        left: 15px !important;
+        padding: 5px;
+    }
+    section.new-login .logged form input:first-child{
+        margin-top: 15px;
+    }
+    section.new-login .logged .social-icons h3{
+        margin-bottom: 0;
+    }
+    section.new-login .logged form .login-btn{
+        border: none;
+    }
+    section.new-login .logged .social-icons{
+        top: -35px;
+    }
+}

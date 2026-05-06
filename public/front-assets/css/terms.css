@@ -1,0 +1,119 @@
+section.banner{
+    background: url(../images/terms-1.webp);
+	width: 100%;
+	height: 400px;
+	background-size: cover;
+	margin-top: 0px; 
+	position: relative;  
+	background-position: center;
+   }
+section.banner .banner-title{
+	   position: absolute;
+	   top: 0;
+	   left: 0;
+	   width: 100%;
+	   height: 100%;
+	   background: #00000078;
+	   display: flex;
+	   justify-content: center;
+	   align-items: center;
+}
+
+
+
+/* terms & condition section */
+
+
+section.term-section .term-cont-sec {
+    padding: 30px;
+    border-radius: 50px;
+    background: var(--other-color);
+}
+
+section.term-section .term-cont{
+    padding: 24px 29px;
+}
+
+section.term-section .term-cont p{
+    font-size: 18px;
+    opacity: 0.8;
+    color: var(--white-color);
+    margin-bottom: 0;
+}
+
+
+section.term-section h3 {
+    color: var(--white-color);
+    position: relative;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+
+
+/* mobile responsive */
+
+@media only screen and (max-width:980px){
+
+    section.term-section .term-cont{
+        padding: 15px 0;
+    }
+    section.term-section .term-cont-sec{
+        padding: 25px;
+    }
+
+    section.term-section .term-cont p{
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    section.term-section h3{
+        font-size: 25px;
+        margin-bottom: 15px;
+    }
+    
+}
+
+@media only screen and (max-width:540px){
+
+    section.term-section .term-cont{
+        padding: 15px 0;
+    }
+    section.term-section .term-cont-sec{
+        padding: 20px;
+    }
+
+    section.term-section .term-cont p{
+        font-size: 12px;
+        line-height: 14px;
+    }
+
+    section.term-section h3{
+        font-size: 17px;
+        margin-bottom: 10px;
+    }
+}
+    
+
+@media only screen and (max-width:400px){
+    section.term-section .term-cont{
+        padding: 15px 0;
+    }
+    section.term-section .term-cont-sec{
+        padding: 20px;
+    }
+
+    section.term-section .term-cont p{
+        font-size: 10px;
+        line-height: 13px;
+        margin-bottom: 0;
+    }
+
+    section.term-section h3{
+        font-size: 15px;
+
+        margin-bottom: 10px;
+    }
+}
+
+

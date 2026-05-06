@@ -1,0 +1,92 @@
+body{
+    background: #222229;
+}
+section.banner{
+    background: url(../images/shop-page.webp);
+    background: url(https://img.freepik.com/premium-photo/hand-holds-user-person-icon-interface-blue-background-user-symbol-your-web-site-design-logo-app-ui-banner_150455-5212.jpg);
+    width: 100%;
+    height: 400px;
+    background-size: cover;
+    /*margin-top: 120px; */
+    position: relative;  
+    background-position: center;
+   } 
+   section.banner .banner-title{
+       position: absolute;
+       top: 0;
+       left: 0;
+       width: 100%;
+       height: 100%;
+       background: #00000078;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+   }
+   .breadcumbs{
+       background-image: radial-gradient(#ffaa74, #b8723f);
+       padding: 15px;
+       position: absolute;
+       bottom: 0;
+       left: 0;
+       width: 100%;
+       background: #f3a3678c;
+   }
+   .breadcumbs .breadcrumb a{
+       color: var(--white-color);
+       background-image: var(--main-bg);
+       background-position: bottom;
+       background-repeat: no-repeat;
+       background-size: 100%;
+       -webkit-background-clip: text;
+       background-clip: text;
+       -webkit-text-fill-color: transparent;
+   
+   }
+   .breadcumbs li.breadcrumb-item {
+       font-size: var(--f18);
+   }
+   .breadcrumb-item+.breadcrumb-item::before{
+       color: #1f0a00;
+   }
+   .breadcrumb-item.active{
+       color: var(--white-color);
+   }
+   
+   .section-11 .nav-item .nav-link{
+    background: var(--btn-color);
+    padding: var(--p10);
+    margin-bottom: var(--m10);
+   }
+   .section-11 .card label{
+    color: var(--heading-color);
+   }
+   .section-11 .card .form-control{
+    background: transparent;
+    color: var(--white-color);
+   }
+   .section-11 .card .form-control::placeholder{
+    color: var(--heading-color);
+   }
+   .btn-dark{
+    background: var(--btn-color);
+    color: var(--white-color);
+   }
+
+
+   .table-responsive thead, tbody, tfoot, tr, td, th{
+    color: var(--white-color);
+   }
+   .section-11 .card table a{
+    color: var(--heading-color);
+   }
+   .section-11 .card table a:hover{
+    color: var(--btn-color);
+   }
+   .section-11 .card .product-title a{
+    color: var(--heading-color);
+    padding-left: var(--p40);
+   }
+   .price.mt-2 {
+    color: var(--white-color);
+    padding-left: var(--p40);
+   }

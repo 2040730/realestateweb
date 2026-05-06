@@ -1,0 +1,123 @@
+
+@media only screen and (max-width: 980px){
+    section.faq-section .page{
+        border-radius: 15px;
+    }
+    section.faq-section h1{
+        font-size: 24px;
+    }
+
+    section.faq-section h4{
+        font-size: 16px;
+    }
+
+    
+    section.banner img{
+        height: auto;
+    }
+    .breadcumbs{
+        display: none;
+    }
+    section.faqs .head h2{
+        font-size: var(--f28);
+    }
+    .sec-line .sec-line1{
+        width: 6%;
+    }
+    .sec-line .sec-line2{
+        width: 20%;
+    }
+    section.faqs .head p{
+        margin-bottom: 20px;
+        font-size: var(--f15);
+    }
+    section.faqs .container{
+        padding: 0;
+    }
+    section.faqs button.accordion-button {
+        font-size: 18px;
+    }
+    section.quick-action .col-4{
+        width: 100%;
+    }
+    section.quick-action .main-sec{
+        justify-content: start;
+        margin-bottom: 20px;
+    }
+
+
+}
+
+@media only screen and (max-width: 540px){
+
+    .faq-section .container{
+        padding: 0;
+    }
+
+    section.faq-section .ac-title{
+        font-size: 12px;
+        padding: 0 10px 0 0;
+
+    }
+
+    section.faq-section .page{
+        border-radius: 15px;
+        padding: 15px 0;
+    }
+
+    section.faq-section .accordion p{
+        font-size: 12px;
+    }
+
+   
+    .accordion-button::after{
+        height: 22px;
+        width: 22px;   
+    }
+    section.faqs .head p{
+        font-size: 14px;
+    }
+  
+
+}
+
+@media only screen and (max-width: 400px){
+
+    .faq-section .container{
+        padding: 0;
+    }
+
+    section.faq-section .ac-trigger{
+        padding:10px;
+    }
+
+    section.faq-section .ac-state:checked ~ .ac-trigger{
+        padding: 12px;
+    }
+
+    section.faq-section .ac-title{
+        font-size: 11px;
+        padding: 0 10px 0 0;
+
+    }
+
+    section.faq-section .accordion p{
+        font-size: 10px;
+        line-height: 20px;
+
+    }
+    section.faq-section .page{
+        border-radius: 15px;
+        padding: 15px 0;
+    }
+    section.faq-section h1{
+        font-size: 24px;
+    }
+
+    section.faq-section h4{
+        font-size: 16px;
+    }
+
+}
+
+

@@ -1,0 +1,245 @@
+/* blog page detail */
+
+section.blog-page-sec{
+    padding: 60px 100px;
+}
+section.blog-page-sec .blog-page{
+    margin-bottom: 20px;
+    border: 1px solid #d4d4d7;
+}
+
+section.blog-page-sec .blog-page-img img{
+    width: 100%;
+    object-fit: cover;
+}
+
+section.blog-page-sec .blog-page-cont{
+    padding: 40px;
+}
+
+section.blog-page-sec .blog-page-cont .blog-page-head {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+section.blog-page-sec .blog-page-cont .blog-page-head i{
+    margin-right: 10px;
+    color: var(--text-color);
+}
+
+section.blog-page-sec .blog-page-cont .blog-page-title {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 8px 0;
+}
+
+section.blog-page-sec .blog-author {
+    margin: 20px 0;
+    background: var(--black-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    padding: 30px;
+}
+
+section.blog-page-sec .blog-author span{
+    margin-top: 10px;
+    color: var(--text-color);
+}
+
+section.blog-page-sec .blog-author p{
+    font-weight: 600;
+}
+
+section.blog-page-sec .blog-other .blog-other-img img{
+    width: 100%;
+    height: 250px;
+}
+
+section.blog-page-sec .blog-page-benefits{
+    margin: 20px 0;
+}
+
+section.blog-page-sec .blog-page-benefits h5{
+    margin: 25px 0 10px 15px;
+}
+
+section.blog-page-sec ul.benefits-list{
+    line-height: 36px;
+    color: var(--white-color);
+}
+
+section.blog-page-sec ul.benefits-list li{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: 15px;
+
+}
+
+section.blog-page-sec ul.benefits-list li i{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #5d5112;
+    width: 20px;
+    height: 20px;
+    font-size: 6px;
+    border-radius: 50%;
+}
+/* sidebar section */
+
+.blog-sidebar-list{
+    list-style: none;
+}
+
+.blog-sidebar-img{
+    display: flex;
+    gap: 10px;
+}
+.blog-sidebar-img a {
+    text-decoration: none;
+}
+.blog-sidebar-img a h6{
+   margin-bottom: 0;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+
+section.blog-page-sec .blog-sidebar-img a img{
+    width: 100%;
+    height: 80px;
+    object-fit: cover;
+}
+
+section.blog-page-sec .blog-sidebar-list{
+    padding: 25px 0 0 0;
+}
+
+section.blog-page-sec .blog-link{
+    display: flex;
+    gap: 17px;
+    flex-direction: column;
+
+}
+
+
+section.blog-page-sec .sidebar{
+    position: relative;
+}
+
+section.blog-page-sec .blog-sidebar{
+    
+    border: 1px solid #cfc4c4;
+    box-shadow: 0px 10px 10px #00000052;
+    padding: 20px;
+    border-radius: 20px;
+    position: sticky;
+    top: 20px
+}
+
+/* mobile respopnsive  */
+
+@media only screen and (max-width: 980px) {
+}
+
+@media only screen and (max-width: 540px) {
+    section.blog-page-sec{
+        padding: 0;       
+    }
+
+    section.blog-page-sec .blog-page-cont{
+        padding: 20px;
+    }
+
+    section.blog-page-sec .blog-page-title h3{
+        font-size: 20px;
+    }
+
+    section.blog-page-sec .blog-page-title p{
+        font-size: 12px;
+        line-height: 20px;
+    }
+
+    section.blog-page-sec .blog-author p{
+        font-size: 12px;
+        line-height: 20px;
+    }
+
+    section.blog-page-sec .blog-author{
+        padding: 30px 10px;
+    }
+
+    section.blog-page-sec .col-8{ 
+        width: 100%;
+    }
+
+    section.blog-page-sec .blog-page-benefits h3{
+        font-size: 20px;
+    }
+
+    section.blog-page-sec .blog-other .col-6{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    section.blog-page-sec .blog-page-benefits h5{
+        font-size: 16px;
+    }
+
+    section.blog-page-sec ul.benefits-list li{
+        font-size: 12px;
+        line-height: 20px;
+    }
+
+    section.blog-page-sec ul.benefits-list li i{
+        height: 18px;
+    }
+
+    section.blog-page-sec .sidebar {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    section.blog-page-sec .blog-other .blog-other-img img{
+        height: 150px;
+    }
+
+    section.blog-page-sec .blog-sidebar-list{
+        padding: 0;
+    }
+}
+
+
+@media only screen and (max-width: 540px) {
+
+.blog-sidebar-img a h6{
+    font-size: 13px;
+}
+
+section.blog-page-sec .blog-sidebar{
+    padding: 20px;
+}
+
+section.blog-page-sec .blog-sidebar h3{
+    font-size: 25px;
+}
+
+section.blog-page-sec .blog-page-title p{
+    font-size: 10px;
+    line-height: 18px;
+}
+
+section.blog-page-sec .blog-author p{
+    font-size: 10px;
+    line-height: 16px;
+}
+
+
+
+}

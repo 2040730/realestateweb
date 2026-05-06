@@ -1,0 +1,407 @@
+/* @media (max-width: 980px){
+    section.product-detail-sec .col-6.img-sec{
+        width: 100%;
+    }
+    section.product-detail-sec .col-6.content{
+        width: 100%;
+        margin-top: 20px;
+    }
+    section.customer-reviews .col-6{
+        width: 100%;
+    }
+    section.card-sec .col-4{
+        width: 50%;
+    }
+    /* width */
+   /* section.product-listing ::-webkit-scrollbar {
+    width: 3px;
+    height: 3px;
+  } */
+  
+  /* Track */
+  /* section.product-listing ::-webkit-scrollbar-track {
+    background: #f1f1f1; 
+  } */
+   
+  /* Handle */
+  /* section.product-listing ::-webkit-scrollbar-thumb {
+    background: var(--btn-color); 
+  }
+  section.product-listing .row{
+    flex-wrap: nowrap;
+    overflow-x: scroll;
+    padding-bottom: 35px;
+}
+section.product-listing .col-3{
+    width: 45%;
+}
+} */
+
+/* 
+@media (max-width: 540px){
+    section.card-sec .col-4{
+        width: 100%;
+        
+    }
+    section.product-detail-sec .img-sec img {
+        height: 320px;
+    }
+    section.product-listing .row{
+        flex-wrap: nowrap;
+        overflow-x: scroll;
+        margin-bottom: 20px;
+    }
+    section.product-listing .col-3{
+        width: 88%;
+    }
+   
+    section.product-detail-sec .owl-dots {
+        display: none;
+    }
+    section.product-detail-sec .product-cont .btns{
+        flex-direction: column;
+        gap: 10px;
+    }
+    section.product-detail-sec .product-cont .btns .c-w-btn{
+        width: 100%;
+    }
+    section.common-banner img {
+        height: 400px;
+    }
+    .form-sec h3{
+        font-size: 25px;
+    }
+    section.customer-reviews .col-6{
+        padding: 0;
+    }
+    section.customer-reviews hr{
+        width: 100%;
+    }
+    section.product-listing .p-img img{
+        height: 280px;
+    }
+    .sec-line .sec-line1{
+        width: 6%;
+    }
+    .sec-line .sec-line2{
+        width: 16%;
+    }
+
+}  */
+
+
+@media only screen and (max-width:980px){
+
+    section{
+        padding: 40px 0;
+    }
+
+    section.detail-sec .sidebar{
+        margin-top: 20px;
+        width: 100%;
+    }
+
+    section.detail-sec .col-8{
+        width: 100%;
+    }
+
+    .highlight-sec h4{
+        margin-bottom: 0;
+    }
+
+    ul.highlight-items{
+        font-size: 14px;
+    }
+
+    section.detail-sec h3{
+        font-size: 30px;
+        margin-bottom: 30px;
+    }  
+    
+    section.detail-sec .owl-item img{
+        height: 370px;
+    }
+}
+
+
+@media only screen and (max-width:540px){
+
+    section{
+        padding: 40px 0;
+    }
+
+    .description p{
+
+        font-size: 11px;
+        line-height: 17px;
+
+    }
+
+    .disclaimer-sec p{
+        font-size: 11px;
+        line-height: 17px;
+    }
+    .description-cont{
+        font-size: 11px;
+        line-height: 17px;
+    }
+
+    section.detail-sec .col-8{
+        width: 100%;
+    }
+
+    .overview .col-4{
+        width: 100%;
+        padding: 0;
+    }
+    section.detail-sec h3{
+        font-size: 25px;
+        margin-bottom: 26px;
+    }
+
+    .overview-detail{
+        margin-bottom: 10px;
+    }
+
+    section.detail-sec .overview-cont span{
+        font-size: 12px;
+    }
+
+    section.detail-sec .overview-cont p{
+        font-size: 13px;
+        margin-bottom: 0;
+    }
+
+    div#pills-tabContent{
+        padding: 20px 0;
+    }
+
+    .amenities-sec .col-4{
+        width: 50%;
+    }
+
+  
+
+    button#pills-home-tab{
+        font-size: 13px;
+    }
+
+    .nav-pills .nav-link{
+        font-size: 13px;
+    }
+
+    section.detail-sec .filter-overlay{
+        border-radius: 0;
+    }
+
+
+    section.detail-sec .amenities-detail{
+        padding: 20px 0;
+        font-size: 10px;
+        gap: 10px;
+    }
+
+    section.detail-sec .sidebar{
+        width: 100%;
+        margin-top: 26px;
+
+    }
+
+    section.detail-sec .highlight-sec h4 {
+        padding: 6px 0;
+        font-size: 16px;
+        margin-bottom: 0;
+    }
+
+    section.detail-sec .highlight-items {
+        padding-left: 20px;
+        font-size: 10px;
+    }
+
+    section.detail-sec .highlight-items li{
+        line-height: 26px;
+    }
+    
+    section.detail-sec .amenities-detail i{
+        width: 35px;
+        height: 35px;
+        font-size: 14px;
+    }
+
+    section.detail-sec .specification-cont .specification-list {
+        padding-left: 19px;
+        font-size: 11px;
+        line-height: 25px;
+        opacity: 0.8;
+    }  
+
+    section.feature-prop .feature-heading h2{
+        font-size: 35px;
+    }
+
+    section.detail-sec .owl-item img{
+        height: 300px;
+    }
+
+    .overview{
+        padding: 20px 0;
+    }
+
+    .description-sec .container{
+        padding: 0;      
+    }
+
+    .description-cont p{
+        font-size: 10px;
+        line-height: 16px;
+    }
+
+    .disclaimer-sec .container{
+        padding: 0;
+    }
+
+    section.detail-sec h2{
+        font-size: 30px;
+    }
+
+    .prop-details p{
+        font-size: 11px;
+    }
+
+    .prop-details-title i{
+        font-size: 15px;
+        margin-right: 5px;
+    }
+
+  
+
+}
+
+@media only screen and (max-width:400px){
+
+    .overview{
+        padding: 20px 0;
+    }
+    .overview .col-4{
+        width: 100%;
+        padding: 0;
+    }
+    .amenities-sec{
+        padding: 0;
+    }
+    .prop-details p{
+        font-size: 11px;
+    }
+
+    section{
+        padding: 40px 0;
+    }
+
+    .prop-details{
+        padding: 20px 15px;
+    }
+    .prop-details-title i{
+        font-size: 13px;
+        margin-right: 3px;
+    }
+
+    section.detail-sec h2{
+        font-size: 22px;
+    }
+
+    .overview .container{
+        padding: 15px 0;
+    }
+
+    .disclaimer-sec p{
+        font-size: 10px;
+        line-height: 15px;
+    }
+    .description-cont p{
+        font-size: 10px;
+        line-height: 15px;
+    }
+
+    section.detail-sec .col-8{
+        width: 100%;
+    }
+
+    button#pills-home-tab {
+        font-size: 10px;
+    }
+
+    .nav-pills .nav-link {
+        font-size: 10px;
+    }
+
+    section.detail-sec h3{
+        font-size: 20px;
+        padding: 20px 13px 0 13px;
+        margin-bottom: 0;
+    }
+    section.detail-sec h3::before{
+        display: none;
+        bottom: 0;
+    }
+
+    .description-cont{
+        padding: 20px 15px;
+    }
+
+    .description-sec{
+        padding: 0;
+    }
+
+    .description-sec .container{
+        padding: 0;
+    }
+
+    .overview-cont .overview-heading h3{
+        padding: 0 5px 20px 5px;
+    }
+
+    section.detail-sec .owl-item img{
+        height: 250px;
+    }
+
+    .disclaimer-sec {
+        padding: 0;
+    }
+
+    .disclaimer-sec .container{
+        padding: 0;
+    }
+
+    section.detail-sec .disclaimer-sec .disclaimer-head h3{
+        padding-left: 0;
+        padding-bottom: 20px;
+    }
+
+    section.detail-sec .filter-overlay{
+        padding: 12px;
+    }
+
+    section.detail-sec .get-touch h3{
+        font-size: 25px;
+        padding-bottom: 20px;
+    }
+
+    section.detail-sec .navigate-input input{
+        border: 1px solid var(--text-color);
+    }
+
+    section.detail-sec .navigate-input input::placeholder{
+        font-size: 12px;
+    }
+
+    section.detail-sec textarea#message{
+        height: 80px;
+        border: 1px solid var(--text-color);
+    }
+
+    section.feature-prop .feature-heading h2{
+        font-size: 35px;
+    }
+     
+    
+}

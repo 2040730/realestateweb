@@ -1,0 +1,305 @@
+body{
+    background: #11121A;
+}
+section.banner{
+ height: 500px;
+ margin-top: 0;
+}
+section.banner img{
+    object-position: top;
+    height: auto;
+   }
+section.banner .banner-title{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #00000078;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.breadcumbs{
+    background-image: radial-gradient(#ffaa74, #b8723f);
+    padding: 15px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #f3a3678c;
+}
+.breadcumbs .breadcrumb a{
+    color: var(--white-color);
+    background-image: var(--main-bg);
+    background-position: bottom;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+.breadcumbs li.breadcrumb-item {
+    font-size: var(--f18);
+}
+.breadcrumb-item+.breadcrumb-item::before{
+    color: #1f0a00;
+}
+.breadcrumb-item.active{
+    color: var(--white-color);
+}
+ 
+
+.section-9 #cart h2{
+    font-size: var(--f22);
+}
+.input-group .btn{
+    background-image: var(--main-bg);
+}
+.section-9 .table td{
+    background: var(--btn-color);
+    color: var(--heading-color);
+}
+
+.section-9 .cart-summery{
+    background: var(--white-color);
+    color: var(--btn-color);
+}
+
+.section-9 .cart-summery h2{
+    color: #1f0a00;
+}
+.section-9 .cart-summery a{
+    background-image: var(--main-bg);
+}
+
+
+/* cart section css */
+
+section.cart-sec{
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    position: relative;
+    background: #11121A;
+}
+section.cart-sec::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background: #00000029;
+}
+.cart-cont{
+    background: #f9f9f953;
+    backdrop-filter: blur(5px);
+    padding: 40px 20px;
+    border-radius: 20px;
+    position: relative;
+}
+
+.card.cart-summery {
+    background: #f9f9f953;
+    backdrop-filter: blur(5px);
+    padding: 15px 20px;
+    border-radius: 20px;
+    position: relative;
+    position: sticky;
+    top: 5px;
+}
+.cart-cont .product-image{
+    height: 170px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+.cart-cont .col-2{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+
+}
+.cart-cont .col-2 button{
+    background: transparent;
+    border-radius: 50%;
+    border: 1px dotted #fff;
+}
+.cart-cont .col-1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cart-cont .col-1 img{
+    width: 22px;
+    height: 22px;
+}
+.cart-cont .col-2 input{
+    height: 30px;
+    background: #0e0f16;
+    color: var(--white-color);
+}
+.cont span{
+    color: #fff;
+    background: #1f0a00;
+    padding: 3px 12px;
+    font-family: var(--primary-font);
+    border-radius: 10px;
+    display: none;
+}
+.cont h5{
+    color: var(--white-color);
+    /* text-shadow: 0 8px 17px rgb(247 164 110); */
+    margin-top: 20px;
+    font-size: var(--f22);
+    opacity: .9;
+    margin-bottom: 5px;
+}
+.cont p{
+    color: #1f0a00;
+    font-weight: 600;
+    margin-bottom: 5px;
+    font-size: var(--f17);
+}
+.cont button{
+    color: var(--white-color);
+}
+.titles{
+    background: #ffffff3b;
+    padding: 15px;
+    border-radius: 20px;
+    margin-bottom: 55px;
+}
+.titles h3{
+    color: #1f0a00;
+    margin-bottom: 0;
+    font-size: 20px;
+    text-shadow: 0 8px 17px rgb(247 164 110);
+}
+.cart-cont .col-2 span{
+    font-size: var(--f20);
+    font-family: var(--primary-font);
+    color: var(--white-color);
+}
+section.cart-sec hr{
+    background: var(--white-color);
+}
+.add-w{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.add-w button{
+    color: var(--white-color);
+    font-size: var(--f15);
+    font-family: var(--primary-font);
+    opacity: .75;
+}
+.add-w a{
+    font-size: var(--f15);
+    color: var(--white-color);
+    font-family: var(--primary-font);
+    opacity: .75;
+}
+.coupons h6{
+    color: #1f0a00;
+    font-size: var(--f17);
+    font-family: var(--primary-font);
+    letter-spacing: 1px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.coupons p{
+    color: var(--white-color);
+    margin-top: 4px;
+    font-size: var(--f15);
+    letter-spacing: 1px;
+}
+.subtotal div{
+    color: var(--white-color);
+    font-family: var(--primary-font);
+    font-size: 20px;
+    font-weight: 600;
+    text-shadow: 0 8px 17px rgb(247 164 110);
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.card.cart-summery a{
+    background-image: var(--main-bg);
+}
+
+
+/* coupons copy */
+.copy-btn{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    left: 0;
+    display: flex;
+    height: 100%;
+    text-align: left;
+    align-items: center;
+    padding-left: 1rem;
+}
+.copy-text {
+	position: relative;
+    text-align: left;
+    font-size: 15px;
+    border: none;
+    width: 100%;
+    background: #ffffff3b;
+    padding: 8px 16px;
+    color: var(--white-color);
+}
+.copy-text input.text {
+	font-size: 14px;
+	color: var(--heading-color);
+	border: none;
+	outline: none;
+    background: transparent;
+}
+.copy-text button {
+	padding: 10px;
+	background: transparent;
+	color: #fff;
+	font-size: 22px;
+	border: none;
+	outline: none;
+	border-radius: 10px;
+	cursor: pointer;
+    text-align: right;
+    width: 100%;
+}
+
+.copy-text button:active {
+	background: transparent;
+}
+.copy-text button:before {
+	content: "Code copied";
+	position: absolute;
+	bottom: -45px;
+	right: 0px;
+	background-image: var(--main-bg);
+	padding: 8px 10px;
+	border-radius: 20px;
+	font-size: 15px;
+	display: none;
+}
+.copy-text button:after {
+	content: "";
+	position: absolute;
+	bottom: -20px;
+	right: 25px;
+	width: 10px;
+	height: 10px;
+	background-image: var(--main-bg);
+	transform: rotate(45deg);
+	display: none;
+}
+.copy-text.active button:before,
+.copy-text.active button:after {
+	display: block;
+}
+

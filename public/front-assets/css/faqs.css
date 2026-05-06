@@ -1,0 +1,129 @@
+section.banner{
+    background: url(../images/about-1.webp);
+	width: 100%;
+	height: 400px;
+	background-size: cover;
+	margin-top: 0px; 
+	position: relative;  
+	background-position: center;
+   }
+section.banner .banner-title{
+	   position: absolute;
+	   top: 0;
+	   left: 0;
+	   width: 100%;
+	   height: 100%;
+	   background: #00000078;
+	   display: flex;
+	   justify-content: center;
+	   align-items: center;
+}
+/* faq section */
+section.faq-section .page {
+    background: var(--other-color);
+    padding: 35px;
+    border-radius: 45px;
+}
+
+section.faq-section h1{
+    color: var(--white-color);
+}
+
+section.faq-section h4{
+    color: var(--text-color);
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+
+
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+section.faq-section .page-wrapper {
+	box-sizing: content-box;
+	max-width: 960px;
+	margin: 0 auto;
+	padding: 0 1rem;
+}
+
+section.faq-section .accordion-group {
+	margin: 1rem 0;
+}
+
+section.faq-section .accordion {
+	background-color: rgb(237, 244, 248);
+	border-radius: 1rem;
+	box-shadow: 0 5px 5px -5px rgb(52 80 99);
+}
+
+section.faq-section .accordion + .accordion {
+	margin-top: 1rem;
+}
+
+section.faq-section .ac-state {
+	display: none;
+}
+
+section.faq-section .ac-trigger {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	cursor: pointer;
+	padding: 1rem;
+	border-radius: 1rem;
+}
+
+section.faq-section .ac-trigger:hover,
+section.faq-section .ac-trigger:focus {
+	background: var(--primary-color);
+    color: var(--main-color);
+}
+
+section.faq-section .ac-title {
+
+    color: var(--black-color);
+}
+
+section.faq-section .ac-icon{
+    color: var(--black-color);
+
+}
+
+section.faq-section .ac-content {
+	display: grid;
+	grid-template-rows: 0fr;
+	transition: grid-template-rows 300ms ease;
+}
+
+section.faq-section .ac-content-inner {
+	overflow: hidden;
+	padding: 12px 20px 0 16px;
+}
+section.faq-section .ac-content-inner p{
+    color: var(--black-color);
+}
+section.faq-section .ac-content img {
+	display: block;
+	margin: 0 auto;
+}
+
+section.faq-section .ac-state:not(:checked) ~ .ac-trigger .ac-icon-close {
+	display: none;
+}
+
+section.faq-section .ac-state:checked ~ .ac-trigger {
+	background: var(--primary-color);
+    color: var(--text-color);
+	box-shadow: 0 5px 5px -5px rgb(52 80 99);
+}
+
+section.faq-section .ac-state:checked ~ .ac-trigger .ac-icon-open {
+	display: none;
+}
+
+section.faq-section .ac-state:checked ~ .ac-content {
+	grid-template-rows: 1fr;
+}

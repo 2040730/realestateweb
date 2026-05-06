@@ -1,0 +1,120 @@
+section.banner{
+    background: url(../images/blog-1.jpg);
+	width: 100%;
+	height: 400px;
+	background-size: cover;
+	margin-top: 0px; 
+	position: relative;  
+	background-position: center;
+   }
+section.banner .banner-title{
+	   position: absolute;
+	   top: 0;
+	   left: 0;
+	   width: 100%;
+	   height: 100%;
+	   background: #00000078;
+	   display: flex;
+	   justify-content: center;
+	   align-items: center;
+}
+
+/* blog-grid section */
+
+
+section.blog-sec{
+    padding: 60px 100px;
+}
+section.blog-sec .blog-grid{
+    margin-bottom: 20px;
+   
+}
+
+section.blog-sec .blog-grid-img img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px 15px 0 0;
+}
+
+section.blog-sec .blog-cont{
+    background: var(--black-color);
+    padding: 22px 15px;
+    border-radius: 0 0 15px 15px;
+}
+
+section.blog-sec .blog-cont .blog-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+section.blog-sec .blog-cont .blog-head i{
+    margin-right: 10px;
+    color: var(--text-color);
+}
+
+section.blog-sec .blog-cont .blog-title {
+    display: flex;
+    flex-direction: column;
+ 
+    padding: 8px 0;
+}
+section.blog-sec .blog-cont .blog-title h3{
+    font-size: 20px;
+}
+
+section.blog-sec .blog-cont .blog-title p{
+    line-height: 22px;
+    font-size: 13px;
+}
+
+
+section.blog-sec .read-more{
+    margin-top: 10px;
+}
+
+section.blog-sec .read-more a{
+    padding: 10px 15px;
+    border-radius: 12px;
+    background-color: var(--text-color);
+    color: var(--white-color);
+    border: none;
+    text-decoration: none;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+
+
+section.blog-sec .upon-pic {
+    padding: 7px 10px;
+    background: rgb(191 141 49 / 79%);
+    position: absolute;
+    top: 17px;
+    left: 35px;
+}
+
+section.blog-sec .upon-pic span{
+    color: var(--white-color);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* blog responsive */
+
+@media only screen and (max-width: 540px){
+
+    section.blog-sec{
+        padding: 40px 0;
+    }
+
+    section.blog-sec .col-4{
+        width: 100%;
+    }
+
+    section.blog-sec .blog-cont .blog-title h3{
+        font-size: 20px;
+    }
+
+}

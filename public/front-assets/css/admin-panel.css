@@ -1,0 +1,392 @@
+body{
+    background: #192F38;
+}
+.wrapper{
+    background: #192F38;
+}
+.content-wrapper{
+    background: #192F38;
+}
+
+input{
+    background: #ACBFCA !important;
+}
+textarea{
+    background: #ACBFCA !important;
+}
+
+/* input,textarea::placeholder{
+    color: #FFF;
+    opacity: 0.7;
+} */
+label{
+    color: #FFF;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+    font-weight: 500;
+    font-size: 18px;
+}
+select{
+    background: #ACBFCA !important;
+    color: #fff;
+}
+aside.main-sidebar{
+    background: #182E37;
+}
+aside.main-sidebar:before {
+    position: absolute;
+    content: "";
+    width: 0.075rem;
+    height: 80%;
+    top: 10%;
+    bottom: 0;
+    inset-inline-start: 0;
+    background: linear-gradient(45deg, transparent, rgba(77, 238, 234, .75), rgba( 77, 238, 234, .75) , rgba( 77, 238, 234, .75), rgba( 77, 238, 234, .75), transparent);
+    box-shadow: 0 8px 17px 0.125px rgba( 77, 238, 234, .75);
+}
+
+nav.main-header.navbar.navbar-expand.navbar-white.navbar-light{
+    background: #182E37;
+}
+.navbar-light .navbar-nav .nav-link i{
+    color: #fff;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+}
+.content-header{
+    background: #1A3740;
+}
+.content-wrapper>.content{
+    background: #1A3740;
+}
+
+.card{
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 0px;
+    padding: 15px 15px 15px 15px;
+    background: rgb(33,70,77);
+/* background: linear-gradient(113deg, rgba(33, 70, 77, 1) 0%, rgb(31 80 81) 59%); */
+background:radial-gradient(circle, rgb(18,55,61) 0%, #121923,#121923 100%);
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+}
+.sidebar .nav-sidebar .nav-item>.nav-link {
+color: #4AE0DD;
+font-size: 15px;
+/* text-shadow: 0 8px 17px rgba( 77, 238, 234, .75); */
+/* opacity: 0.6; */
+}
+.sidebar .nav-sidebar .nav-item>.nav-link p{
+    opacity: .6;
+}
+.sidebar .nav-sidebar .nav-item>.nav-link:hover p{
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+    opacity: 1;
+}
+.sidebar .nav-sidebar .active-dash{
+    color: #4AE0DD;
+    font-size: 15px;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+    opacity: 1 !important;
+    background: transparent;
+}
+.sidebar .nav-sidebar .active-dash:before{
+content: "";
+    position: absolute;
+    background: transparent;
+    height: 25px;
+    width: 5px;
+    inset-inline-start: 10px;
+    box-shadow: 0 0 10px 2px rgba( 77, 238, 234, .75), 0 0 10px 2px rgba( 77, 238, 234, .75);
+    z-index: 9;
+    inset-inline-start: -15px ;
+}
+.content-header h1{
+    color: #4AE0DD;
+    font-size: 26px;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+}
+
+.main-header .navbar-nav .nav-item img{
+    object-fit: contain;
+}
+.content-header .btn-primary{
+    background: transparent;
+    border: 1px dotted #4AE0DD;
+    box-shadow: 0 0 1px 1px rgba( 77, 238, 234, .75);
+}
+.content-header .btn-primary:hover{
+    box-shadow: 0 0 2px 3px rgba( 77, 238, 234, .75);
+}
+
+.card:before {
+    position: absolute;
+    content: "";
+    width: 80%;
+    height: 1px;
+    top: 0;
+    background: linear-gradient(45deg, transparent, rgba( 77, 238, 234, .75), rgba( 77, 238, 234, .75), rgba( 77, 238, 234, .75), rgba( 77, 238, 234, .75), transparent);
+    inset-inline-start: 10%;
+    box-shadow: 0 8px 17px 0 rgba( 77, 238, 234, .75);
+}
+nav.main-header.navbar.navbar-expand.navbar-white.navbar-light:before {
+    position: absolute;
+    content: "";
+    width: 80%;
+    height: 1px;
+    top: 0;
+    background: linear-gradient(45deg, transparent, rgba( 77, 238, 234, .75), rgba( 77, 238, 234, .75), rgba( 77, 238, 234, .75), rgba( 77, 238, 234, .75), transparent);
+    inset-inline-start: 10%;
+    box-shadow: 0 8px 17px 0 rgba( 77, 238, 234, .75);
+}
+.content-header:before {
+    position: absolute;
+    content: "";
+    width: 80%;
+    height: 1px;
+    top: 0;
+    background: linear-gradient(45deg, transparent, rgba( 77, 238, 234, .75), rgba( 77, 238, 234, .75), rgba( 77, 238, 234, .75), rgba( 77, 238, 234, .75), transparent);
+    inset-inline-start: 10%;
+    box-shadow: 0 8px 17px 0 rgba( 77, 238, 234, .75);
+}
+.card-header input{
+    background: transparent !important;
+    border: 1px solid #4AE0DD;
+}
+.card-header button{
+    background: transparent;
+    border: 1px solid #4AE0DD;
+    color: #fff;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+}
+.card-header{
+    color: #fff;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+    background: transparent;
+    line-height: 2rem;
+}
+.card .table thead th{
+    color: #fff;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+    font-size: 16px;
+    font-weight: 500;
+}
+.card .table td{
+    color: #fff;
+    opacity: 0.7;
+    font-size: 14px;
+    vertical-align: baseline;
+}
+.card img{
+    border-radius: 10px;
+    box-shadow: 0 8px 17px rgba( 77, 238, 234, .35);
+}
+.table td, .table th{
+    border-top: 1px solid #4ae0dde8;
+    color: #fff;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+
+}
+  .table tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+.card .text-success{
+color: #4AE0DD !important;
+text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+}
+.card .text-danger{
+    color: #fff;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+}
+.card td a{
+    color: #fff !important;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+}
+.card-header{
+    border-bottom: 1px solid rgb(184 229 228 / 41%);
+    padding-bottom: 20px;
+}
+.navbar-expand .navbar-nav .dropdown-menu{
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+}
+.navbar-expand .navbar-nav .dropdown-menu h4{
+    color: #4AE0DD;
+    font-size: 22px;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+    font-weight: 600;
+}
+.navbar-expand .navbar-nav .dropdown-menu .mb-3{
+    color: #fff;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+}
+.dropdown-menu-lg .dropdown-item{
+    color: #fff;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75); 
+}
+.alert-success {
+    color: #fff;
+    background-color: transparent;
+    border-color: #4AE0DD;
+    box-shadow: 0 0 8px #4AE0DD;
+}
+.alert-success button{
+    color: #fff !important;
+    opacity: 1;
+}
+.alert-success button:hover{
+    color: #4AE0DD;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75); 
+}
+.main-footer{
+    background:  linear-gradient(113deg, rgba(33, 70, 77, 1) 0%, rgb(31 80 81) 59%) !important;
+    color: #FFF;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75); 
+    font-weight: 500;
+    border: none;
+    position: relative;
+}
+.main-footer:before {
+    position: absolute;
+    content: "";
+    width: 80%;
+    height: 1px;
+    top: 0;
+    background: linear-gradient(45deg, transparent, rgba(77, 238, 234, .75), rgba(77, 238, 234, .75), rgba(77, 238, 234, .75), rgba(77, 238, 234, .75), transparent);
+    inset-inline-start: 10%;
+    box-shadow: 0 8px 17px 0 rgba( 77, 238, 234, .75);
+}
+.dropzone{
+    background: transparent !important;
+    color: #fff;
+    border: 2px solid #fff !important;
+}
+.small-box>.inner h3{
+    color: #FFF;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+}
+.small-box>.inner p{
+    color: #4AE0DD;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+}
+.small-box>.small-box-footer {
+    color: #4AE0DD !important;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+}
+.card-body h2{
+    color: #4AE0DD;
+    font-size: 22px;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+}
+input::placeholder{
+    color: #151e1d !important;
+    text-shadow: 0 8px 17px rgba( 77, 238, 234, .75);
+    font-size: 14px;
+}
+input.form-control.float-right::placeholder{
+    color: #fff !important;
+}
+
+
+
+
+
+/* admin panel login design css */
+
+
+.login-page{
+    background: url(../images/1.jpg);
+    position: relative;
+}
+.login-page::before{
+    content: '';
+    background: rgba(0, 0, 0, 0.41);
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+.login-page .card img{
+    box-shadow: none;
+    height: 65px;
+}
+.login-page .card-header.text-center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.login-page p.login-box-msg{
+    color: #fff;
+}
+.login-page button.btn.btn-primary.btn-block {
+    background: transparent;
+    border: 2px solid #115b70;
+}
+.login-page button.btn.btn-primary.btn-block:hover{
+    box-shadow: 0 1px 8px 0 rgba( 77, 238, 234, .75);
+}
+.login-page .card-primary.card-outline{
+    border-top: 3px solid #13e3ff;
+}
+.login-page .card-body p a{
+    color: #13e3ff;
+}
+.login-page .alert-danger{
+    background-image: radial-gradient(circle, rgb(18,55,61) 0%, #121923,#121923 100%);
+    border-color:#14e3fe;
+}
+.login-page .alert .close, .alert .mailbox-attachment-close{
+    color: #14e3fe;
+    opacity: 1.2;
+}
+
+.note-editor.note-airframe .note-editing-area .note-editable, .note-editor.note-frame .note-editing-area .note-editable{
+    background: #acbfca;
+}
+.note-codable{
+    background: #000000 !important;
+}
+.btn-outline-dark {
+    color: #fff !important;
+    border-color: #29b4dd !important;
+    background: transparent !important;
+    box-shadow: 0 8px 17px 0 rgba( 77, 238, 234, .75) !important;
+
+}
+.btn-primary {
+    /* color: #1e2628; */
+    background-color: #29b4dd;
+    border-color: #47d4d1;
+    box-shadow: 0 8px 17px 0 rgba( 77, 238, 234, .75);
+}
+
+.sidebar .nav-sidebar .nav-item>.nav-link svg{
+    font-size: 20px;
+    line-height: 0;
+    margin-inline-end: 10px;
+    width: 20px;
+    height: 20px;
+    line-height: 20px;
+    border-radius: 2px;
+    text-align: center;
+    color: #4DEEEA;
+    fill: #4DEEEA;
+}
+
+.loader {
+	position: fixed;
+	left: 0px;
+	top: 0px;
+	width: 100%;
+	height: 100%;
+	z-index: 9999;
+	background: url(../images/loader.svg) 50% 50% no-repeat rgb(26 40 55);
+  /* background-size:cover; */
+}
+
+/* <div id="global-loader">
+			<img src="https://laravelui.spruko.com/zem/build/assets/img/loader.svg" class="loader-img" alt="loader">
+		</div> */

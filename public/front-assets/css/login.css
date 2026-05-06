@@ -1,0 +1,229 @@
+body{
+    background-image: var(--main-bg);
+}
+
+section.banner{ 
+    background: url(../images/login.jpg);
+    width: 100%;
+    height: 400px;
+    background-size: cover;
+    margin-top: 120px; 
+    position: relative;  
+   } 
+   section.banner .banner-title{
+       position: absolute;
+       top: 0;
+       left: 0;
+       width: 100%;
+       height: 100%;
+       background: #00000078;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+   }
+   .breadcumbs{
+       background-image: radial-gradient(#ffaa74, #b8723f);
+       padding: 15px;
+       position: absolute;
+       bottom: 0;
+       left: 0;
+       width: 100%;
+       background: #f3a3678c;
+   }
+   .breadcumbs .breadcrumb a{
+       color: var(--white-color);
+       background-image: var(--main-bg);
+       background-position: bottom;
+       background-repeat: no-repeat;
+       background-size: 100%;
+       -webkit-background-clip: text;
+       background-clip: text;
+       -webkit-text-fill-color: transparent;
+   
+   }
+   .breadcumbs li.breadcrumb-item {
+       font-size: var(--f18);
+   }
+   .breadcrumb-item+.breadcrumb-item::before{
+       color: #1f0a00;
+   }
+   .breadcrumb-item.active{
+       color: var(--white-color);
+   }
+
+   section.login-page .login-form{
+    width: 100%;
+    background: #f2b181;
+}
+section.login-page .login-form h4.modal-title{
+  color: #1f0a00;
+}
+section.login-page .login-form img{
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 0 0 55px 0;
+}
+section.login-page .login-form .col-6{
+  padding: 0;
+} 
+section.login-page .login-form .login-cont{
+  border-radius: 50px 0 0px 0;
+  padding: var(--p55);
+}
+section.login-page .login-form .login-cont input{
+  margin-top: var(--m30);
+  background: transparent;
+  color: #3d1500;  
+  border: none;
+  border-bottom: 2px solid #3f1500;
+  background: transparent;
+  border-radius: 0;
+}
+section.login-page .login-form .login-cont input::placeholder{
+  color: #3d1500;
+}
+section.login-page .login-form .login-cont input:focus{
+  box-shadow: 0 0 0 0.1rem rgb(58 20 0 / 41%);
+}
+section.login-page .login-form .login-cont form{
+  padding: 50px;
+  background: #ffcfac;
+  border-radius: 30px;
+  margin-bottom: 20px; 
+}
+section.login-page .login-form .login-cont form input.btn.btn-dark.btn-block.btn-lg{
+  width: 100%;
+  background-image: var(--main-bg);
+  color: var(--white-color);
+  margin-bottom: var(--m20);
+}
+section.login-page .login-form .login-cont form button{
+  width: 100%;
+  background-image: var(--main-bg);
+  color: var(--white-color);
+  margin-bottom: var(--m20);
+  margin-top: var(--m20);
+}
+section.login-page .login-form .login-cont .social-media{
+  display: flex;
+  gap: 35px;
+  justify-content: center;
+  align-items: center;
+  margin-top: var(--m20);
+}
+section.login-page .login-form .login-cont .social-media a i{
+  font-size: var(--f20);
+  color: #1f0a00;
+}
+section.login-page .login-form .login-cont a{
+  color: #1f0a00;
+}
+
+/* new login page starts */
+section.new-login{
+  background: url(../images/login.jpg);
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  padding-top: 235px;
+  background-attachment: fixed;
+}
+section.new-login::before{
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background: #10101070;
+}
+section.new-login .container{
+  position: relative;
+  height: 100%;
+}
+section.new-login .logged{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  flex-direction: column;
+}
+section.new-login .logged form{
+  background: #ffffff53;
+  backdrop-filter: blur(5px);
+  padding: 70px 20px; 
+  width: 400px;
+  border-radius: 20px;
+  position: relative;
+}
+
+section.new-login .logged form input{
+  border: none;
+  background: transparent;
+  border-bottom: 1px solid #3f1500;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 0;
+  width: 100%;
+  padding-left: 30px;
+}
+section.new-login .logged form input:first-child{
+  margin-top: var(--m35);
+}
+section.new-login .logged form .login-btn{
+  background: var(--btn-color);
+  width: 100%;
+  margin-top: var(--m30);
+}
+section.new-login .logged .social-icons {
+  background: var(--btn-color);
+  backdrop-filter: blur(5px);
+  padding: 10px 25px;
+  position: absolute;
+  top: -50px;
+  width: 90%;
+  right: 0;
+  left: 20px;
+  border-radius: 20px;
+  text-align: center;
+}
+section.new-login .logged .social-icons h3{
+  color: var(--white-color);
+  text-shadow: 0 8px 17px rgb(247 164 110);
+}
+section.new-login .logged .social-icons i{
+  color: var(--white-color);
+  font-size: var(--f18);
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: .3s ease-in-out;
+}
+section.new-login .logged .social-icons i:hover{
+  background: var(--btn-color);
+  box-shadow: 0px 6px 16px 0px rgb(224 146 93);
+}
+section.new-login .logged .social-icons .icons{
+  display: none;
+  justify-content: space-between;
+  padding: 10px 25px;
+}
+section.new-login .logged .form-group{
+  position: relative;
+}
+section.new-login .logged .form-group i{
+  position: absolute;
+  left: 3px;
+  top: 15px;
+}
+section.new-login .logged a{
+  font-size: 15px;
+  color: var(--btn-color);
+  font-weight: 600;
+}
+
+.form-control:focus{
+  box-shadow: 0 0 0 0.08rem rgb(74 25 0);
+}
