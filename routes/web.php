@@ -51,7 +51,8 @@ use Illuminate\Http\Request;
 // });
     // Front pages 
 
-    // test controller => admin  panel  ko  table  ke  through  update  kiya  gya hai 
+    // test controller => admin  panel  ko  table  ke   through  update  kiya  gya hai kyuki  table me password enc
+    //Laravel ka Hash::make() password ko secure hashed form me convert karta hai.
     Route::get('/test', function(){
 
     //  $user = User::find(1);
