@@ -23,6 +23,7 @@ use App\Http\Controllers\ContactController;
 use App\Http\Controllers\admin\OrderController;
 use App\Http\Controllers\admin\ShippingController;
 use App\Http\Controllers\admin\DiscountCodeController;
+use App\Http\Controllers\InquiryController;
 use Illuminate\Support\Str;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\DB;
@@ -71,6 +72,9 @@ use Illuminate\Http\Request;
     Route::get('/', [FrontController::class, 'index'])->name('front.home');
     Route::get('/shop/{categorySlug?}/{subCategorySlug?}', [ShopController::class, 'index'])->name('front.shop');
     Route::get('/product/{slug}', [ShopController::class, 'product'])->name('front.product');
+    //custom  enquiry  form devrise  
+    Route::post('/inquiry', [InquiryController::class, 'store'])
+    ->name('inquiry.store');
 
     // cart to payment method routes
 
@@ -111,11 +115,11 @@ use Illuminate\Http\Request;
 
 
 
-    // paypal payment gateaway
+    // paypal payment gateaway       
     Route::get("order-payment/{id}", [CartController::class, 'orderPayment']);
     Route::get("paypal/submit/{id}",[CartController::class, 'paypalPayment'])->name("paypal.submit");
 
-// apply discount
+// apply discount 
 
 
 
