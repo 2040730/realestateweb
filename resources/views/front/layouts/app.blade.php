@@ -263,7 +263,7 @@
 					    <div class="col-6">
 
                             <div class="footer-4-left">
-							   <p>Design And Developed By Ansh Bhatnagar</p>
+							   <p>Design And Developed By Manish Yadav</p>
                             </div>
 
                         </div>
